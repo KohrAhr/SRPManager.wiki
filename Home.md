@@ -1,5 +1,4 @@
-# Application Whitelisting Support Guide
-# for IT HelpDesk
+# Application Whitelisting Support Guide for IT HelpDesk
 
 Peter Gubarevich	07-Jan-2019
 
