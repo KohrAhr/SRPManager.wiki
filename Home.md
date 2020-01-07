@@ -49,3 +49,18 @@ Note that some other extensions such as PS1 may be processed in an implicit non-
 -	A user tries to run some **legitimate program from untrusted source folder** like %Desktop%. AWL prevents execution. The user could try solving the issue themselves by moving files to a previously declared safe folder such as C:\Applications;
 
 -	Some legitimate software such as Cisco WebEx **drops an additional executable module** under User’s %Temp% folder, and fails to launch it. To resolve this issue, an Administrator should extend the policy to include the required module by using one of the supported rule types.
+
+
+
+
+
+
+![](http://1click.lv/github/srpmonitor/2ndinstance.gif)
+
+![](http://1click.lv/github/srpmonitor/EnableDisable.gif)
+
+![](http://1click.lv/github/srpmonitor/EnforceMode.gif)
+
+![](http://1click.lv/github/srpmonitor/ExitFromCommandLine.gif)
+
+![](http://1click.lv/github/srpmonitor/RunAs.gif)
