@@ -14,15 +14,23 @@ Peter Gubarevich	07-Jan-2019
 2.	By the moment when a User tries to launch any executable, or some running program tries to load an additional module from a file, AWL makes a decision if this file is allowed to run by checking its **pre-defined Rules**. If no Rule applies, an execution is blocked.
 
 3.	AWL implements the following Rule types:
+
 •	**Path rules** check the Name and Path of the required file against a pre-defined list of allowed paths (like C:\Program Files\*, \\Server\Data\*.exe, %Temp%\fb??.dll and so on);
+
 •	**Hash rules** calculate SHA256 and MD5 hashes of the requested file, and compare them with a pre-defined list of allowed hashes;
+
 •	**Certificate rules** compare a certificate of the required file’s Digital signature with a pre-defined list of allowed Certificates;
+
 
 4.	The detailed list of Extensions that are considered to be Executables:
 BAS	COM	HLP	ISP	MST	REG	VB
+
 BAT	CPL	HTA	MSC	OCX	SCR	WSC
+
 CHM	CRT	INF	MSI	PCD	SHS	
+
 CMD	EXE	INS	MSP	PIF	URL	
+
 
 Note that some other extensions such as PS1 may be processed in an implicit non-configurable way.
 
